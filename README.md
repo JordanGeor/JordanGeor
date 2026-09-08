@@ -14,12 +14,6 @@ SiteGuard performs safe, non-invasive checks for TLS certificates, HTTP security
 
 → [View SiteGuard](https://github.com/JordanGeor/SiteGuard)
 
-### 🍷 Wine Stock
-
-An **Android inventory management application** designed for restaurant wine stock management.
-
-The application provides a simple digital workflow for managing wines, recording stock additions and removals, and viewing current inventory quantities.
-
 ### ⭐ QRate
 
 A **FastAPI-based review management platform** for restaurants.
@@ -33,6 +27,8 @@ The project includes administrative and owner functionality for managing restaur
 - **Mobile Development:** Android
 - **Services:** Firebase
 - **Tools:** Git, GitHub, pytest
+
+  → [View SiteGuard](https://github.com/JordanGeor/QRate)
 
 ## Interests
 
