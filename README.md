@@ -40,11 +40,12 @@ The project compares STA/LTA and the Stochastic Outbreak (SO) Algorithm for seis
 
 ## Technologies
 
-- **Languages:** Python, Kotlin
-- **Backend:** FastAPI
+- **Languages:** Python, Kotlin, PHP, JavaScript
+- **Backend:** FastAPI, PHP
+- **Databases & Services:** MySQL, Firebase
 - **Mobile Development:** Android
-- **Services:** Firebase
-- **Tools:** Git, GitHub, pytest
+- **Scientific Computing:** ObsPy, NumPy, SciPy
+- **Tools:** Git, GitHub, Docker, pytest
 
 ## Interests
 
@@ -52,3 +53,4 @@ The project compares STA/LTA and the Stochastic Outbreak (SO) Algorithm for seis
 - Software Development
 - Information Systems
 - Web & Mobile Application Development
+- Scientific & Data Analysis
