@@ -22,6 +22,14 @@ The project includes administrative and owner functionality for managing restaur
 
  → [View QRate](https://github.com/JordanGeor/QRate)
 
+ ### 🌐 Internet Technologies
+
+A **PHP and MySQL web application** developed as a university team project.
+
+Includes user authentication, profile management, personal lists, item search, YAML export, and Docker-based deployment.
+
+→ [View Project](https://github.com/JordanGeor/internet_technologies)
+
  ### 📈 Stochastic Analysis of Seismological Data
 
 My **Bachelor's Thesis**, focused on the analysis of real seismic waveform data using **Python** and **ObsPy**.
