@@ -22,6 +22,14 @@ The project includes administrative and owner functionality for managing restaur
 
  → [View QRate](https://github.com/JordanGeor/QRate)
 
+ ### 📈 Stochastic Analysis of Seismological Data
+
+My **Bachelor's Thesis**, focused on the analysis of real seismic waveform data using **Python** and **ObsPy**.
+
+The project compares STA/LTA and the Stochastic Outbreak (SO) Algorithm for seismic phase detection, alongside time-domain and frequency-domain analysis.
+
+→ [View Project](https://github.com/JordanGeor/Stochastic_Analysis_of_Seismological_Data)
+
 ## Technologies
 
 - **Languages:** Python, Kotlin
