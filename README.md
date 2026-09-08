@@ -20,6 +20,8 @@ A **FastAPI-based review management platform** for restaurants.
 
 The project includes administrative and owner functionality for managing restaurants, reviews, contacts, and related business information.
 
+ → [View QRate](https://github.com/JordanGeor/QRate)
+
 ## Technologies
 
 - **Languages:** Python, Kotlin
@@ -27,8 +29,6 @@ The project includes administrative and owner functionality for managing restaur
 - **Mobile Development:** Android
 - **Services:** Firebase
 - **Tools:** Git, GitHub, pytest
-
-  → [View SiteGuard](https://github.com/JordanGeor/QRate)
 
 ## Interests
 
