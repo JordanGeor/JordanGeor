@@ -1,3 +1,4 @@
+
 # Hi, I'm Iordanis Georgiadis 👋
 
 Informatics graduate specializing in **Information Systems**, with a focus on **Software Development**.
@@ -25,6 +26,10 @@ A **reservation and business management application** designed to simplify daily
 Built with **Python, Kivy, FastAPI, and Firebase**, the application provides centralized reservation management and role-based functionality for administrators, receptionists, and staff.
 
 **Platform:** Android
+
+**License:** Proprietary Software — All Rights Reserved.
+
+→ [View AfterReservations](https://github.com/JordanGeor/AfterReservations)
 
 ### ⭐ QRate
 
