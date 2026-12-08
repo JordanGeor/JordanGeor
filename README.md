@@ -5,8 +5,6 @@ Informatics graduate specializing in **Information Systems**, with a focus on **
 
 I design and develop practical software solutions, including mobile applications, business management systems, and web platforms.
 
-My goal is to turn real-world problems into reliable, user-friendly software products.
-
 ## Featured Projects
 
 ### 📚 Pontiaki
